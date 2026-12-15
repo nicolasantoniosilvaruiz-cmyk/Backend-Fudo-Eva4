@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+# Archivos temporales de SQLite.
+db.sqlite3-journal
+db.sqlite3-wal
+db.sqlite3-shm
+
+# Base poblada incluida para la revisión académica.
+!db.sqlite3
